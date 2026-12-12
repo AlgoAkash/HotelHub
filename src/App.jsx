@@ -8,6 +8,7 @@ import HotelDetails from "./pages/HotelDetails";
 import Favorites from "./pages/Favorites";
 import NotFound from "./pages/NotFound";
 import ScrollToTop from "./components/ScrollToTop";
+// import NotFound from "./pages/NotFound";
 
 function App() {
   return (
